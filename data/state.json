@@ -49267,7 +49267,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49422,7 +49422,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49577,7 +49577,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49721,7 +49721,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -49865,7 +49865,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -95004,7 +95004,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311208982:Color=Coral+Pink&Storage=128",
         "store": "vodafone",
@@ -95053,7 +95053,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311208977:Color=Oceanic+Blue&Storage=128",
         "store": "vodafone",
@@ -114260,7 +114260,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311208822:Color=Marble+Black&Storage=128",
         "store": "vodafone",
@@ -114304,7 +114304,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311208823:Color=Wilderness+Green&Storage=128",
         "store": "vodafone",
@@ -114353,7 +114353,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1210008895:Color=White",
         "store": "vodafone",
@@ -114402,7 +114402,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1210008896:Color=White",
         "store": "vodafone",
@@ -114448,10 +114448,15 @@
           "at": "2026-11-28T11:22:32+00:00",
           "price": "11999.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "11999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209098:Color=Twilight+Orange&Storage=256",
         "store": "vodafone",
@@ -114459,7 +114464,7 @@
         "variant": "XIAOMI Redmi 15C 4G, 8GB RAM ,256GB, Dual Sim -Twilight Orange",
         "sku": "1311209098",
         "price": "11999.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/redmi-15c-4g-smart-phone-256GB?Color=Twilight+Orange&Storage=256",
         "source_path": "/en/prod/redmi-15c-4g-smart-phone-256GB",
@@ -114500,7 +114505,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209099:Color=Moonlight+Blue&Storage=256",
         "store": "vodafone",
@@ -114549,7 +114554,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209109:Color=Mint+Green&Storage=256",
         "store": "vodafone",
@@ -114598,7 +114603,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T11:22:32+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209097:Color=Midnight+Black&Storage=256",
         "store": "vodafone",
@@ -114639,10 +114644,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "13499.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "13499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209595:Color=Deep+Blue&Storage=256",
         "store": "vodafone",
@@ -114683,10 +114693,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "13499.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "13499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209596:Color=Black&Storage=256",
         "store": "vodafone",
@@ -114727,10 +114742,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "13499.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "13499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209597:Color=Oak+Green&Storage=256",
         "store": "vodafone",
@@ -114771,10 +114791,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "13499.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "13499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209598:Color=Louts+Purple&Storage=256",
         "store": "vodafone",
@@ -114820,10 +114845,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "14499.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "14499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209599:Color=Deep+Blue&Storage=256",
         "store": "vodafone",
@@ -114869,10 +114899,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "13799.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "13799.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209600:Color=Black&Storage=256",
         "store": "vodafone",
@@ -114918,10 +114953,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "13799.00",
           "available": false
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "13799.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209601:Color=Orange&Storage=256",
         "store": "vodafone",
@@ -114967,10 +115007,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "15599.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "15599.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209602:Color=Deep+Blue&Storage=256",
         "store": "vodafone",
@@ -115016,10 +115061,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "15299.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "15299.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209603:Color=Black&Storage=256",
         "store": "vodafone",
@@ -115065,10 +115115,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "15299.00",
           "available": false
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "15299.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T16:06:14+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209604:Color=Orange&Storage=256",
         "store": "vodafone",
@@ -115114,10 +115169,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "8199.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "8199.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209547:Color=Black&Storage=64",
         "store": "vodafone",
@@ -115163,10 +115223,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "7999.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "7999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209549:Color=Purple&Storage=64",
         "store": "vodafone",
@@ -115212,10 +115277,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "7999.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "7999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209548:Color=Blue&Storage=64",
         "store": "vodafone",
@@ -115261,10 +115331,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "9249.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "9249.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209462:Color=Black&Storage=128",
         "store": "vodafone",
@@ -115310,10 +115385,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "9249.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "9249.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209461:Color=Mist+Blue&Storage=128",
         "store": "vodafone",
@@ -115359,10 +115439,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "9249.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "9249.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209464:Color=Sunset+Orange&Storage=128",
         "store": "vodafone",
@@ -115408,10 +115493,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "9249.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "9249.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209463:Color=Palm+Green&Storage=128",
         "store": "vodafone",
@@ -115457,10 +115547,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "9099.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "9099.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209468:Color=Black&Storage=64",
         "store": "vodafone",
@@ -115506,10 +115601,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "8899.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "8899.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209465:Color=Palm+Green&Storage=64",
         "store": "vodafone",
@@ -115555,10 +115655,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "8899.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "8899.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209467:Color=Mist+Blue&Storage=64",
         "store": "vodafone",
@@ -115604,10 +115709,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "8899.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "8899.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:1311209466:Color=Sunset+Orange&Storage=64",
         "store": "vodafone",
@@ -115653,10 +115763,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "16999.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "16999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:131120111:Color=Celestail+Purple&Storage=256",
         "store": "vodafone",
@@ -115702,10 +115817,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "17499.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "17499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:131120112:Color=Sky+Teal&Storage=256",
         "store": "vodafone",
@@ -115751,10 +115871,15 @@
           "at": "2026-11-25T16:06:14+00:00",
           "price": "17499.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T16:08:36+00:00",
+          "price": "17499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T17:08:22+00:00",
+      "last_seen": "2026-11-28T16:08:36+00:00",
       "item": {
         "key": "vodafone:131120113:Color=Black&Storage=256",
         "store": "vodafone",
@@ -128116,7 +128241,7 @@
     "4222682743a38e0ae86442194848b346671402b6516dcf108d5778341f0545ae": "2026-11-26T07:18:40+00:00"
   },
   "cursors": {
-    "vodafone": 640
+    "vodafone": 652
   },
   "health": {
     "signature": "",
