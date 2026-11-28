@@ -49267,7 +49267,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T12:22:00+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49422,7 +49422,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T12:22:00+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49577,7 +49577,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T12:22:00+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49721,7 +49721,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T12:22:00+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -49865,7 +49865,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T12:22:00+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -92090,7 +92090,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559943859:",
         "store": "vodafone",
@@ -92141,10 +92141,15 @@
           "at": "2026-11-25T13:54:48+00:00",
           "price": "592.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T13:27:19+00:00",
+          "price": "592.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T13:54:48+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:121310494:",
         "store": "vodafone",
@@ -92219,10 +92224,15 @@
           "at": "2026-11-25T13:54:48+00:00",
           "price": "439.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T13:27:19+00:00",
+          "price": "439.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T13:54:48+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:111113034:",
         "store": "vodafone",
@@ -113949,7 +113959,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559943862:",
         "store": "vodafone",
@@ -113998,7 +114008,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559943864:",
         "store": "vodafone",
@@ -114039,10 +114049,15 @@
           "at": "2026-11-25T13:54:48+00:00",
           "price": "5199.00",
           "available": true
+        },
+        {
+          "at": "2026-11-28T13:27:19+00:00",
+          "price": "5199.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T13:54:48+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559943863:",
         "store": "vodafone",
@@ -121426,7 +121441,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559943860:",
         "store": "vodafone",
@@ -121470,7 +121485,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559943861:",
         "store": "vodafone",
@@ -123038,7 +123053,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559944072:",
         "store": "vodafone",
@@ -123072,7 +123087,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559944075:",
         "store": "vodafone",
@@ -123111,7 +123126,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559944074:",
         "store": "vodafone",
@@ -123150,7 +123165,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T09:22:55+00:00",
+      "last_seen": "2026-11-28T13:27:19+00:00",
       "item": {
         "key": "vodafone:9559944073:",
         "store": "vodafone",
@@ -127976,7 +127991,7 @@
     "4222682743a38e0ae86442194848b346671402b6516dcf108d5778341f0545ae": "2026-11-26T07:18:40+00:00"
   },
   "cursors": {
-    "vodafone": 604
+    "vodafone": 616
   },
   "health": {
     "signature": "",
