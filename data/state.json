@@ -49272,7 +49272,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-29T03:19:33+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49437,7 +49437,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-29T03:19:33+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49597,7 +49597,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-29T03:19:33+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49746,7 +49746,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-29T03:19:33+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -49895,7 +49895,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-29T03:19:33+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -95360,10 +95360,15 @@
           "at": "2026-11-28T15:19:38+00:00",
           "price": "399.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "399.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559942766:Color=Black",
         "store": "vodafone",
@@ -95404,10 +95409,15 @@
           "at": "2026-11-28T15:19:38+00:00",
           "price": "250.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "250.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943832:",
         "store": "vodafone",
@@ -95415,7 +95425,7 @@
         "variant": "Redragon PISCES P016 Gaming Mouse Pad (Medium) - Black x Red",
         "sku": "9559943832",
         "price": "250.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/redragon-pisces-p016-gaming-mouse-pad-medium-black-x-red",
         "source_path": "/en/prod/redragon-pisces-p016-gaming-mouse-pad-medium-black-x-red",
@@ -95463,10 +95473,15 @@
           "at": "2026-11-28T15:19:38+00:00",
           "price": "840.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "840.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943848:",
         "store": "vodafone",
@@ -95522,10 +95537,15 @@
           "at": "2026-11-25T20:38:37+00:00",
           "price": "1100.00",
           "available": false
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "1100.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T20:38:37+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943852:",
         "store": "vodafone",
@@ -95533,7 +95553,7 @@
         "variant": "Redragon STENTOR GS500 Stereo Gaming Speakers - Black",
         "sku": "9559943852",
         "price": "1100.00",
-        "available": false,
+        "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/redragon-stentor-gs500-stereo-gaming-speakers-black",
         "source_path": "/en/prod/redragon-stentor-gs500-stereo-gaming-speakers-black",
@@ -95605,10 +95625,15 @@
           "at": "2026-11-25T20:38:37+00:00",
           "price": "1099.00",
           "available": false
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "1099.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T20:38:37+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943853:",
         "store": "vodafone",
@@ -95707,10 +95732,15 @@
           "at": "2026-11-25T20:38:37+00:00",
           "price": "2150.00",
           "available": false
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "2150.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T20:38:37+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943838:",
         "store": "vodafone",
@@ -95766,10 +95796,15 @@
           "at": "2026-11-28T15:19:38+00:00",
           "price": "1649.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "1649.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559942783:Color=Blue",
         "store": "vodafone",
@@ -95839,10 +95874,15 @@
           "at": "2026-11-25T20:38:37+00:00",
           "price": "49999.00",
           "available": false
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "49999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-25T20:38:37+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943601:",
         "store": "vodafone",
@@ -95888,10 +95928,15 @@
           "at": "2026-11-28T15:19:38+00:00",
           "price": "15999.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "15999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943206:",
         "store": "vodafone",
@@ -99675,10 +99720,15 @@
           "at": "2026-11-28T15:19:38+00:00",
           "price": "1299.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "1299.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559942775:Color=Black",
         "store": "vodafone",
@@ -124031,10 +124081,15 @@
           "at": "2026-11-22T19:27:33+00:00",
           "price": "1195.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "1195.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-22T19:27:33+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943854:",
         "store": "vodafone",
@@ -124042,7 +124097,7 @@
         "variant": "Redragon ORPHEUS GS550 Gaming Speaker Soundbar - Black",
         "sku": "9559943854",
         "price": "1195.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/redragon-orpheus-gs550-gaming-speaker-soundbar-black",
         "source_path": "/en/prod/redragon-orpheus-gs550-gaming-speaker-soundbar-black",
@@ -124075,10 +124130,15 @@
           "at": "2026-11-28T15:19:38+00:00",
           "price": "515.00",
           "available": true
+        },
+        {
+          "at": "2026-11-29T12:12:14+00:00",
+          "price": "515.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-28T15:19:38+00:00",
+      "last_seen": "2026-11-29T12:12:14+00:00",
       "item": {
         "key": "vodafone:9559943833:",
         "store": "vodafone",
@@ -128468,11 +128528,11 @@
     "d4b989811586dc76b5efd10199a1e693b91a33b9a6ef5ba1a42faceba5003fa8": "2026-11-29T03:19:33+00:00"
   },
   "cursors": {
-    "vodafone": 688
+    "vodafone": 700
   },
   "health": {
     "signature": "",
-    "daily_at": "2026-11-28T11:22:32+00:00"
+    "daily_at": "2026-11-29T12:12:14+00:00"
   },
   "channel_welcome": "@NOV_OFFERS"
 }
