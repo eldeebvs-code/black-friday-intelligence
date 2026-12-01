@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-30T11:47:34+00:00",
+  "at": "2026-12-01T16:33:06+00:00",
   "mode": "notify",
   "telegram_configured": true,
   "providers": [
@@ -12,18 +12,20 @@
     },
     {
       "store": "raya",
-      "status": "error",
-      "error": "Store connection failed"
+      "variants": 1,
+      "in_stock": 1,
+      "status": "ok",
+      "scope": "Pinned Samsung 45W adapter only; not whole store"
     },
     {
       "store": "vodafone",
-      "variants": 15,
-      "in_stock": 7,
+      "variants": 23,
+      "in_stock": 11,
       "status": "ok",
       "scope": "Two charger listings each run; 12 rotating product pages from sitemap. These alternatives are not certified for the requested phone by this watcher.",
-      "catalogue_products": 716,
+      "catalogue_products": 632,
       "pages_checked": 14,
-      "next_cursor": 20,
+      "next_cursor": 32,
       "page_errors": []
     }
   ],
@@ -50,5 +52,5 @@
       "reason": "2026-11-07 legacy product links redirected to category; current shop requires a separate verified adapter."
     }
   ],
-  "completed_at": "2026-11-30T11:49:14+00:00"
+  "completed_at": "2026-12-01T16:33:45+00:00"
 }

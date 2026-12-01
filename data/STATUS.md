@@ -1,21 +1,21 @@
 # حالة مراقب الأسعار
 
-آخر اكتمال فحص (UTC): 2026-11-30T11:49:14+00:00
+آخر اكتمال فحص (UTC): 2026-12-01T16:33:45+00:00
 
 الجدول: كل 15 دقيقة تقريبًا؛ GitHub قد يؤخر التشغيل. الكمبيوتر لا يلزم أن يكون مفتوحًا.
 
 | المصدر | الحالة | الاختيارات المفحوصة | المتوفر |
 |---|---|---:|---:|
 | elghazawy | ok | 1 | 1 |
-| raya | error | 0 | 0 |
-| vodafone | ok | 15 | 7 |
+| raya | ok | 1 | 1 |
+| vodafone | ok | 23 | 11 |
 
 ## نطاق التغطية
 
 - elghazawy: Pinned Samsung 45W adapter only; not whole store
-- raya: Store connection failed
+- raya: Pinned Samsung 45W adapter only; not whole store
 - vodafone: Two charger listings each run; 12 rotating product pages from sitemap. These alternatives are not certified for the requested phone by this watcher.
-  خريطة المتجر: 716 منتج، فُحصت 14 صفحة في هذه الدورة؛ لا يعني فحص كل المنتجات كل 15 دقيقة.
+  خريطة المتجر: 632 منتج، فُحصت 14 صفحة في هذه الدورة؛ لا يعني فحص كل المنتجات كل 15 دقيقة.
 
 ## مصادر غير مفعلة — لا ترسل عروضًا
 
