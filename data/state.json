@@ -49279,10 +49279,15 @@
           "at": "2026-12-01T16:33:06+00:00",
           "price": "900.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "900.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-01T16:33:06+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49454,10 +49459,15 @@
           "at": "2026-12-01T16:33:06+00:00",
           "price": "999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-01T16:33:06+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49624,10 +49634,15 @@
           "at": "2026-12-01T16:33:06+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-01T16:33:06+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49783,10 +49798,15 @@
           "at": "2026-12-01T16:33:06+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-01T16:33:06+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -49942,10 +49962,15 @@
           "at": "2026-12-01T16:33:06+00:00",
           "price": "922.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "922.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-01T16:33:06+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -52891,10 +52916,15 @@
           "at": "2026-11-23T06:52:59+00:00",
           "price": "25999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "25999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T06:52:59+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:9559942566:Color=Black",
         "store": "vodafone",
@@ -52945,10 +52975,15 @@
           "at": "2026-11-23T06:52:59+00:00",
           "price": "25999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "25999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T06:52:59+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:9559942568:Color=White",
         "store": "vodafone",
@@ -52999,10 +53034,15 @@
           "at": "2026-11-23T06:52:59+00:00",
           "price": "24299.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "24299.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T06:52:59+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:121127279:",
         "store": "vodafone",
@@ -53048,10 +53088,15 @@
           "at": "2026-11-23T06:52:59+00:00",
           "price": "26999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "26999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T06:52:59+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:9559942567:Color=White",
         "store": "vodafone",
@@ -53097,10 +53142,15 @@
           "at": "2026-11-23T06:52:59+00:00",
           "price": "26999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "26999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T06:52:59+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:9559942564:Color=Black",
         "store": "vodafone",
@@ -53108,7 +53158,7 @@
         "variant": "Apple Magic Keyboard for iPad Pro 13 inch M4 Black",
         "sku": "9559942564",
         "price": "26999.00",
-        "available": false,
+        "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/apple-magic-keyboard-for-ipad-pro-13-inch-m4?Color=Black",
         "source_path": "/en/prod/apple-magic-keyboard-for-ipad-pro-13-inch-m4",
@@ -53151,17 +53201,22 @@
           "at": "2026-11-23T06:52:59+00:00",
           "price": "24999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "21750.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T06:52:59+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:9559942294:Color=Black",
         "store": "vodafone",
         "name": "Apple Magic Keyboard iPad Pro12.9 Black English KB",
         "variant": "Apple Magic Keyboard iPad Pro12.9 Black English KB",
         "sku": "9559942294",
-        "price": "24999.00",
+        "price": "21750.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/apple-magic-keyboard-ipad-pro129-english-kb?Color=Black",
@@ -53205,10 +53260,15 @@
           "at": "2026-11-23T06:52:59+00:00",
           "price": "24999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "24999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T06:52:59+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:9559942295:Color=White",
         "store": "vodafone",
@@ -53352,10 +53412,15 @@
           "at": "2026-11-20T18:40:55+00:00",
           "price": "1349.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "1349.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-20T18:40:55+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:1210008979:",
         "store": "vodafone",
@@ -53435,17 +53500,22 @@
           "at": "2026-11-12T12:43:41+00:00",
           "price": "2999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "1999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-12T12:43:41+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113208:",
         "store": "vodafone",
         "name": "Apple Original iPhone 17 Pro Max Clear Case with MagSafe",
         "variant": "Apple Original iPhone 17 Pro Max Clear Case with MagSafe",
         "sku": "111113208",
-        "price": "2999.00",
+        "price": "1999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/apple-original-iphone-17-pro-max-clear-case-with-magsafe",
@@ -53494,10 +53564,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113212:Color=Midnight",
         "store": "vodafone",
@@ -53553,10 +53628,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113213:Color=Terra+Cotta",
         "store": "vodafone",
@@ -53612,10 +53692,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113209:Color=Orange",
         "store": "vodafone",
@@ -53671,17 +53756,22 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "2999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "1999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113210:Color=Neon+Yellow",
         "store": "vodafone",
         "name": "Apple Original iPhone 17 Pro Max Silicone Case with MagSafe - Neon Yellow",
         "variant": "Apple Original iPhone 17 Pro Max Silicone Case with MagSafe - Neon Yellow",
         "sku": "111113210",
-        "price": "2999.00",
+        "price": "1999.00",
         "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/apple-original-iphone-17-pro-max-silicone-case-with-magsafe?Color=Neon+Yellow",
@@ -53730,10 +53820,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113211:Color=Purple+Fog",
         "store": "vodafone",
@@ -53789,10 +53884,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113214:Color=Black",
         "store": "vodafone",
@@ -53848,10 +53948,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113892:Color=Crisp+Blue",
         "store": "vodafone",
@@ -53907,10 +54012,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113894:Color=Black",
         "store": "vodafone",
@@ -53966,10 +54076,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113893:Color=Navy+Blue",
         "store": "vodafone",
@@ -54025,10 +54140,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113891:Color=Olive",
         "store": "vodafone",
@@ -54036,7 +54156,7 @@
         "variant": "Apple Original iPhone 18 Pro Silicone Case with MagSafe - Olive",
         "sku": "111113891",
         "price": "3499.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/apple-original-iphone-18-pro-silicone-case-with-magsafe?Color=Olive",
         "source_path": "/en/prod/apple-original-iphone-18-pro-silicone-case-with-magsafe",
@@ -54084,10 +54204,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3799.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3799.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113889:Color=Magenta",
         "store": "vodafone",
@@ -54143,10 +54268,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3799.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3799.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113890:Color=Burgundy",
         "store": "vodafone",
@@ -54202,17 +54332,22 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "4399.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "4200.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113911:Color=Black",
         "store": "vodafone",
         "name": "Apple Original iPhone 18 Pro TechWoven Case with MagSafe - Black",
         "variant": "Apple Original iPhone 18 Pro TechWoven Case with MagSafe - Black",
         "sku": "111113911",
-        "price": "4399.00",
+        "price": "4200.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/apple-original-iphone-18-pro-techwoven-case-with-magsafe?Color=Black",
@@ -54261,17 +54396,22 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "4399.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3830.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113907:Color=Mulberry",
         "store": "vodafone",
         "name": "Apple Original iPhone 18 Pro TechWoven Case with MagSafe - Mulberry",
         "variant": "Apple Original iPhone 18 Pro TechWoven Case with MagSafe - Mulberry",
         "sku": "111113907",
-        "price": "4399.00",
+        "price": "3830.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/apple-original-iphone-18-pro-techwoven-case-with-magsafe?Color=Mulberry",
@@ -54320,10 +54460,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "4699.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "4699.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113910:Color=Chambray+Blue",
         "store": "vodafone",
@@ -54379,10 +54524,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "4399.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "4399.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113906:Color=Burgundy",
         "store": "vodafone",
@@ -54438,10 +54588,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "4699.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "4699.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113908:Color=Olive",
         "store": "vodafone",
@@ -54497,10 +54652,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "4699.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "4699.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113909:Color=Taupe",
         "store": "vodafone",
@@ -104970,10 +105130,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113895:Color=Magenta",
         "store": "vodafone",
@@ -105024,10 +105189,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113900:Color=Black",
         "store": "vodafone",
@@ -105078,10 +105248,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113899:Color=Navy+Blue",
         "store": "vodafone",
@@ -105132,10 +105307,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113898:Color=Crisp+Blue",
         "store": "vodafone",
@@ -105191,10 +105371,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": false
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113896:Color=Burgundy",
         "store": "vodafone",
@@ -105250,10 +105435,15 @@
           "at": "2026-11-26T09:51:03+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-02T14:05:22+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T09:51:03+00:00",
+      "last_seen": "2026-12-02T14:05:22+00:00",
       "item": {
         "key": "vodafone:111113897:Color=Olive",
         "store": "vodafone",
@@ -129218,14 +129408,15 @@
     "5f05e48670189183d23b5f2172d96e3acded8a121c9ad679faf85f47a56be5d9": "2026-11-25T09:34:10+00:00",
     "4222682743a38e0ae86442194848b346671402b6516dcf108d5778341f0545ae": "2026-11-26T07:18:40+00:00",
     "5df919355c0b1d71c2f8e59de9ce1011d9ad002141f7e3da2113ddcbf80ab18a": "2026-11-28T22:44:56+00:00",
-    "d4b989811586dc76b5efd10199a1e693b91a33b9a6ef5ba1a42faceba5003fa8": "2026-11-29T03:19:33+00:00"
+    "d4b989811586dc76b5efd10199a1e693b91a33b9a6ef5ba1a42faceba5003fa8": "2026-11-29T03:19:33+00:00",
+    "efe35dedf40caa7b29d0f5c4e03e3280240129e40c53152a8f26123c416dc25d": "2026-12-02T14:05:22+00:00"
   },
   "cursors": {
-    "vodafone": 32
+    "vodafone": 44
   },
   "health": {
-    "signature": "",
-    "daily_at": "2026-12-01T16:33:06+00:00"
+    "signature": "vodafone",
+    "daily_at": "2026-12-02T14:05:22+00:00"
   },
   "channel_welcome": "@NOV_OFFERS"
 }
