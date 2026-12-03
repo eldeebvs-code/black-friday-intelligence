@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T14:05:22+00:00",
+  "at": "2026-12-03T16:29:42+00:00",
   "mode": "notify",
   "telegram_configured": true,
   "providers": [
@@ -19,27 +19,23 @@
     },
     {
       "store": "vodafone",
-      "variants": 36,
-      "in_stock": 15,
+      "variants": 40,
+      "in_stock": 11,
       "status": "partial",
       "scope": "Two charger listings each run; 12 rotating product pages from sitemap. These alternatives are not certified for the requested phone by this watcher.",
-      "catalogue_products": 639,
+      "catalogue_products": 810,
       "pages_checked": 14,
-      "next_cursor": 44,
+      "next_cursor": 56,
       "page_errors": [
         {
           "path": "/en/prod/apple-original-iphone-18-pro-max-clear-case-with-magsafe",
-          "error": "Exact product group missing"
-        },
-        {
-          "path": "/en/prod/apple-original-iphone-duo-folio-with-kickstand-for-magsafe",
           "error": "Exact product group missing"
         }
       ]
     }
   ],
-  "notifications_sent": 1,
-  "candidates": 1,
+  "notifications_sent": 0,
+  "candidates": 0,
   "errors": [],
   "execution_location": "cloud",
   "offers_channel": "@NOV_OFFERS",
@@ -61,5 +57,5 @@
       "reason": "2026-11-07 legacy product links redirected to category; current shop requires a separate verified adapter."
     }
   ],
-  "completed_at": "2026-12-02T14:06:01+00:00"
+  "completed_at": "2026-12-03T16:30:27+00:00"
 }
