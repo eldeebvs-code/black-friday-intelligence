@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T08:59:17+00:00",
+  "at": "2026-12-04T17:52:59+00:00",
   "mode": "notify",
   "telegram_configured": true,
   "providers": [
@@ -20,12 +20,12 @@
     {
       "store": "vodafone",
       "variants": 15,
-      "in_stock": 11,
+      "in_stock": 4,
       "status": "ok",
       "scope": "Two charger listings each run; 12 rotating product pages from sitemap. These alternatives are not certified for the requested phone by this watcher.",
-      "catalogue_products": 675,
+      "catalogue_products": 808,
       "pages_checked": 14,
-      "next_cursor": 68,
+      "next_cursor": 80,
       "page_errors": []
     }
   ],
@@ -52,5 +52,5 @@
       "reason": "2026-11-07 legacy product links redirected to category; current shop requires a separate verified adapter."
     }
   ],
-  "completed_at": "2026-12-04T08:59:56+00:00"
+  "completed_at": "2026-12-04T17:53:41+00:00"
 }
