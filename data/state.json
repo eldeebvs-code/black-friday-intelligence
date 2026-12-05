@@ -49302,7 +49302,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49497,7 +49497,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49687,7 +49687,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49866,7 +49866,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -50045,7 +50045,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -58284,10 +58284,15 @@
           "at": "2026-11-23T13:14:44+00:00",
           "price": "124999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "124999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T13:14:44+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:9559944008:",
         "store": "vodafone",
@@ -58333,10 +58338,15 @@
           "at": "2026-11-23T13:14:44+00:00",
           "price": "161999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "161999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T13:14:44+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:9559944018:",
         "store": "vodafone",
@@ -58382,10 +58392,15 @@
           "at": "2026-11-23T13:14:44+00:00",
           "price": "190.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "190.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T13:14:44+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113487:",
         "store": "vodafone",
@@ -58439,7 +58454,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113503:Color=White",
         "store": "vodafone",
@@ -58493,7 +58508,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113506:Color=Dark+Gray",
         "store": "vodafone",
@@ -106378,10 +106393,15 @@
           "at": "2026-11-26T12:50:40+00:00",
           "price": "62999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "62999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:02:15+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:9559944007:",
         "store": "vodafone",
@@ -106432,10 +106452,15 @@
           "at": "2026-11-26T12:50:40+00:00",
           "price": "69499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "69499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:02:15+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:9559944017:",
         "store": "vodafone",
@@ -120519,10 +120544,15 @@
           "at": "2026-11-26T12:50:40+00:00",
           "price": "6299.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "6299.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:02:15+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:9559944044:",
         "store": "vodafone",
@@ -120568,10 +120598,15 @@
           "at": "2026-11-26T14:02:15+00:00",
           "price": "61999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "61999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:02:15+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:9559944009:",
         "store": "vodafone",
@@ -123362,7 +123397,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113495:",
         "store": "vodafone",
@@ -123401,7 +123436,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T08:31:48+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113507:",
         "store": "vodafone",
@@ -123432,18 +123467,23 @@
           "at": "2026-11-20T23:03:37+00:00",
           "price": "1799.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "899.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-20T23:03:37+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113491:",
         "store": "vodafone",
         "name": "AUKEY CC-P2 Car Charger 75Wwith biult-in USB-C Cable1xUSB-C1xUSB-A - Gray",
         "variant": "AUKEY CC-P2 Car Charger 75Wwith biult-in USB-C Cable1xUSB-C1xUSB-A - Gray",
         "sku": "111113491",
-        "price": "1799.00",
-        "available": true,
+        "price": "899.00",
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/aukey-cc-p2-car-charger-75wwith-biult-in-usb-c-cable1xusb-c1xusb-a-gray",
         "source_path": "/en/prod/aukey-cc-p2-car-charger-75wwith-biult-in-usb-c-cable1xusb-c1xusb-a-gray",
@@ -123466,18 +123506,23 @@
           "at": "2026-11-20T23:03:37+00:00",
           "price": "2069.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T17:27:50+00:00",
+          "price": "999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-20T23:03:37+00:00",
+      "last_seen": "2026-12-05T17:27:50+00:00",
       "item": {
         "key": "vodafone:111113484:",
         "store": "vodafone",
         "name": "AUKEY CC-P3 Car Charger 100W 2xUSB-C1xUSB-A - Gray",
         "variant": "AUKEY CC-P3 Car Charger 100W 2xUSB-C1xUSB-A - Gray",
         "sku": "111113484",
-        "price": "2069.00",
-        "available": true,
+        "price": "999.00",
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/aukey-cc-p3-car-charger-100w-2xusb-c1xusb-a-gray",
         "source_path": "/en/prod/aukey-cc-p3-car-charger-100w-2xusb-c1xusb-a-gray",
@@ -129838,11 +129883,11 @@
     "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 92
+    "vodafone": 104
   },
   "health": {
     "signature": "",
-    "daily_at": "2026-12-04T08:59:17+00:00"
+    "daily_at": "2026-12-05T17:27:50+00:00"
   },
   "channel_welcome": "@NOV_OFFERS"
 }
