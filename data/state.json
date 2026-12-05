@@ -49294,10 +49294,15 @@
           "at": "2026-12-04T08:59:17+00:00",
           "price": "900.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "900.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-04T17:52:59+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49484,10 +49489,15 @@
           "at": "2026-12-04T08:59:17+00:00",
           "price": "999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-04T17:52:59+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49669,10 +49679,15 @@
           "at": "2026-12-04T08:59:17+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-04T17:52:59+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49843,10 +49858,15 @@
           "at": "2026-12-04T08:59:17+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-04T17:52:59+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -50017,10 +50037,15 @@
           "at": "2026-12-04T08:59:17+00:00",
           "price": "922.00",
           "available": false
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "922.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-04T17:52:59+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -58406,10 +58431,15 @@
           "at": "2026-11-20T23:03:37+00:00",
           "price": "1890.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "1890.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-20T23:03:37+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113503:Color=White",
         "store": "vodafone",
@@ -58455,10 +58485,15 @@
           "at": "2026-11-20T23:03:37+00:00",
           "price": "2199.00",
           "available": false
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "2199.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-20T23:03:37+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113506:Color=Dark+Gray",
         "store": "vodafone",
@@ -58681,10 +58716,15 @@
           "at": "2026-11-26T14:58:47+00:00",
           "price": "3999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "3999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:58:47+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111112840:",
         "store": "vodafone",
@@ -58735,10 +58775,15 @@
           "at": "2026-11-26T14:58:47+00:00",
           "price": "699.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "699.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:58:47+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111112738:",
         "store": "vodafone",
@@ -123309,17 +123354,22 @@
           "at": "2026-11-20T23:03:37+00:00",
           "price": "450.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "399.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-20T23:03:37+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113495:",
         "store": "vodafone",
         "name": "AUKEY CB-DCC241 Cable 240W DTY Braided C-to-C - Gray",
         "variant": "AUKEY CB-DCC241 Cable 240W DTY Braided C-to-C - Gray",
         "sku": "111113495",
-        "price": "450.00",
+        "price": "399.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/aukey-cb-dcc241-cable-240w-dty-braided-c-to-c-gray",
@@ -123343,17 +123393,22 @@
           "at": "2026-11-20T23:03:37+00:00",
           "price": "899.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "599.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-20T23:03:37+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113507:",
         "store": "vodafone",
         "name": "AUKEY CC-P1 Pathfinder Mix 3 66W Fast Charging Car Charger - Gray",
         "variant": "AUKEY CC-P1 Pathfinder Mix 3 66W Fast Charging Car Charger - Gray",
         "sku": "111113507",
-        "price": "899.00",
+        "price": "599.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/aukey-cc-p1-pathfinder-mix-3-66w-fast-charging-car-charger-gray",
@@ -123523,10 +123578,15 @@
           "at": "2026-11-26T16:01:32+00:00",
           "price": "699.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "699.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T16:01:32+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113512:",
         "store": "vodafone",
@@ -123611,10 +123671,15 @@
           "at": "2026-11-26T16:01:32+00:00",
           "price": "2249.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "2249.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T16:01:32+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113481:",
         "store": "vodafone",
@@ -123743,10 +123808,15 @@
           "at": "2026-11-26T16:01:32+00:00",
           "price": "999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T16:01:32+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113502:",
         "store": "vodafone",
@@ -123787,10 +123857,15 @@
           "at": "2026-11-26T14:58:47+00:00",
           "price": "1349.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "1349.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T16:01:32+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113496:",
         "store": "vodafone",
@@ -123831,10 +123906,15 @@
           "at": "2026-11-26T14:58:47+00:00",
           "price": "1299.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "1299.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T16:01:32+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111113497:",
         "store": "vodafone",
@@ -123842,7 +123922,7 @@
         "variant": "AUKEY PB-Y47 Spark Sling 10000mAh,30W Fast Charging Power Bank with Built-in USB-C Cable - White",
         "sku": "111113497",
         "price": "1299.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/aukey-pb-y47-spark-sling-10000mah30w-fast-charging-power-bank-with-built-in-usb-c-cable-white",
         "source_path": "/en/prod/aukey-pb-y47-spark-sling-10000mah30w-fast-charging-power-bank-with-built-in-usb-c-cable-white",
@@ -123963,10 +124043,15 @@
           "at": "2026-11-26T14:58:47+00:00",
           "price": "399.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "399.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T16:01:32+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111114086:",
         "store": "vodafone",
@@ -124007,10 +124092,15 @@
           "at": "2026-11-26T14:58:47+00:00",
           "price": "179.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "179.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:58:47+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111114082:Color=Black",
         "store": "vodafone",
@@ -124051,10 +124141,15 @@
           "at": "2026-11-26T14:58:47+00:00",
           "price": "179.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T08:31:48+00:00",
+          "price": "179.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T14:58:47+00:00",
+      "last_seen": "2026-12-05T08:31:48+00:00",
       "item": {
         "key": "vodafone:111114083:Color=White",
         "store": "vodafone",
@@ -129739,10 +129834,11 @@
     "4222682743a38e0ae86442194848b346671402b6516dcf108d5778341f0545ae": "2026-11-26T07:18:40+00:00",
     "5df919355c0b1d71c2f8e59de9ce1011d9ad002141f7e3da2113ddcbf80ab18a": "2026-11-28T22:44:56+00:00",
     "d4b989811586dc76b5efd10199a1e693b91a33b9a6ef5ba1a42faceba5003fa8": "2026-11-29T03:19:33+00:00",
-    "efe35dedf40caa7b29d0f5c4e03e3280240129e40c53152a8f26123c416dc25d": "2026-12-02T14:05:22+00:00"
+    "efe35dedf40caa7b29d0f5c4e03e3280240129e40c53152a8f26123c416dc25d": "2026-12-02T14:05:22+00:00",
+    "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 80
+    "vodafone": 92
   },
   "health": {
     "signature": "",
