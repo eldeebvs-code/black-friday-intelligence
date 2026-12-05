@@ -49302,7 +49302,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T17:27:50+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49494,10 +49494,15 @@
           "at": "2026-12-05T08:31:48+00:00",
           "price": "999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T17:27:50+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49505,7 +49510,7 @@
         "variant": "Black / adapter only",
         "sku": "8806097039709",
         "price": "999.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://www.rayashop.com/en/samsung-usb-c-wall-charger-45-watt-black-ep-t4511nbegue-2",
         "target_id": "samsung-t4511-black",
@@ -49687,7 +49692,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T17:27:50+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49866,7 +49871,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T17:27:50+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -50045,7 +50050,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T17:27:50+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -59978,17 +59983,22 @@
           "at": "2026-11-23T16:40:18+00:00",
           "price": "9999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "10845.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T16:40:18+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113943:",
         "store": "vodafone",
         "name": "BERGEN Water Dispenser - 3 Taps (Cold, Ambient & Hot) - 2.5ft 500W BYB538 - Black/Red",
         "variant": "BERGEN Water Dispenser - 3 Taps (Cold, Ambient & Hot) - 2.5ft 500W BYB538 - Black/Red",
         "sku": "111113943",
-        "price": "9999.00",
+        "price": "10845.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bergen-water-dispenser-3-taps-cold-ambient--hot-25ft-500w-byb538-black-red",
@@ -60032,17 +60042,22 @@
           "at": "2026-11-23T16:40:18+00:00",
           "price": "9599.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "10845.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T16:40:18+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113944:",
         "store": "vodafone",
         "name": "BERGEN Water Dispenser - 3 Taps (Cold, Ambient & Hot) - 2.5ft 500W BYB538 - Black/Silver",
         "variant": "BERGEN Water Dispenser - 3 Taps (Cold, Ambient & Hot) - 2.5ft 500W BYB538 - Black/Silver",
         "sku": "111113944",
-        "price": "9599.00",
+        "price": "10845.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bergen-water-dispenser-3-taps-cold-ambient--hot-25ft-500w-byb538-black-silver",
@@ -60722,17 +60737,22 @@
           "at": "2026-11-26T19:21:54+00:00",
           "price": "32999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "35999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:4444170444:",
         "store": "vodafone",
         "name": "Bosch Coffee Machine Series 2 Fully automatic VeroCafe TIE20119 - Piano black",
         "variant": "Bosch Coffee Machine Series 2 Fully automatic VeroCafe TIE20119 - Piano black",
         "sku": "4444170444",
-        "price": "32999.00",
+        "price": "35999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-coffee-machine-series-2-fully-automatic-verocafe-tie20119-piano-black",
@@ -60898,17 +60918,22 @@
           "at": "2026-11-26T18:07:13+00:00",
           "price": "3199.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:4444170432:",
         "store": "vodafone",
         "name": "Bosch Hand Blender 600W MSM66120 - Grey",
         "variant": "Bosch Hand Blender 600W MSM66120 - Grey",
         "sku": "4444170432",
-        "price": "3199.00",
+        "price": "3499.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-hand-blender-600w-msm66120-grey",
@@ -106511,17 +106536,22 @@
           "at": "2026-11-23T17:42:16+00:00",
           "price": "7777.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "8795.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T17:42:16+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113931:",
         "store": "vodafone",
         "name": "Black & Decker 14.4V Lithium-ion Pivot Dustbuster Hand Vacuum 27.5W PV1420L - White",
         "variant": "Black & Decker 14.4V Lithium-ion Pivot Dustbuster Hand Vacuum 27.5W PV1420L - White",
         "sku": "111113931",
-        "price": "7777.00",
+        "price": "8795.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/black-decker-144v-lithium-ion-pivot-dustbuster-hand-vacuum-275w-pv1420l-white",
@@ -106584,17 +106614,22 @@
           "at": "2026-11-23T16:40:18+00:00",
           "price": "9999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "10845.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T16:40:18+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113945:",
         "store": "vodafone",
         "name": "BERGEN Water Dispenser - 3 Taps (Cold, Ambient & Hot) - 2.5ft 500W BYB538 - Black/Gold",
         "variant": "BERGEN Water Dispenser - 3 Taps (Cold, Ambient & Hot) - 2.5ft 500W BYB538 - Black/Gold",
         "sku": "111113945",
-        "price": "9999.00",
+        "price": "10845.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bergen-water-dispenser-3-taps-cold-ambient-hot-25ft-500w-byb538-blackgold",
@@ -106633,17 +106668,22 @@
           "at": "2026-11-23T16:40:18+00:00",
           "price": "9499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "9895.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T16:40:18+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113932:",
         "store": "vodafone",
         "name": "Black & Decker 10-in-1 Steam Mop, 1300 Watts, with 10 Accessories 380ml FSMH13E10 - White",
         "variant": "Black & Decker 10-in-1 Steam Mop, 1300 Watts, with 10 Accessories 380ml FSMH13E10 - White",
         "sku": "111113932",
-        "price": "9499.00",
+        "price": "9895.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/black-decker-10-in-1-steam-mop-1300-watts-with-10-accessories-380ml-fsmh13e10-white",
@@ -106682,17 +106722,22 @@
           "at": "2026-11-23T17:42:16+00:00",
           "price": "15499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "17445.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T17:42:16+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113933:",
         "store": "vodafone",
         "name": "Black & Decker 3-in-1 Vacuum 14.4V BHFEA420J",
         "variant": "Black & Decker 3-in-1 Vacuum 14.4V BHFEA420J",
         "sku": "111113933",
-        "price": "15499.00",
+        "price": "17445.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/black-decker-3-in-1-vacuum-144v-bhfea420j",
@@ -106736,17 +106781,22 @@
           "at": "2026-11-26T19:21:54+00:00",
           "price": "6999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "7399.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111114105:",
         "store": "vodafone",
         "name": "Black & Decker Air Fryer 1700 Watt 6 Liters Digital AF7060 -Black",
         "variant": "Black & Decker Air Fryer 1700 Watt 6 Liters Digital AF7060 -Black",
         "sku": "111114105",
-        "price": "6999.00",
+        "price": "7399.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/black-decker-air-fryer-1700-watt-6-liters-digital-af-7060-black",
@@ -106790,17 +106840,22 @@
           "at": "2026-11-26T19:21:54+00:00",
           "price": "7499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "8245.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:111113935:",
         "store": "vodafone",
         "name": "Black & Decker Bagless Vacuum Cleaner 2000W 2.5L Multi Color VM2080",
         "variant": "Black & Decker Bagless Vacuum Cleaner 2000W 2.5L Multi Color VM2080",
         "sku": "111113935",
-        "price": "7499.00",
+        "price": "8245.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/black-decker-bagless-vacuum-cleaner-2000w-25l-multi-color-vm2080",
@@ -125453,10 +125508,15 @@
           "at": "2026-11-26T18:07:13+00:00",
           "price": "32999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "32999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:GSN33ALEE8:",
         "store": "vodafone",
@@ -125487,17 +125547,22 @@
           "at": "2026-11-26T18:07:13+00:00",
           "price": "29999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-05T23:26:48+00:00",
+          "price": "30999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-05T23:26:48+00:00",
       "item": {
         "key": "vodafone:KDN47NLEE8:",
         "store": "vodafone",
         "name": "Bosch free-standing fridge-freezer with freezer at top 413L Stainless steel look, Total No Frost",
         "variant": "Bosch free-standing fridge-freezer with freezer at top 413L Stainless steel look, Total No Frost",
         "sku": "KDN47NLEE8",
-        "price": "29999.00",
+        "price": "30999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-free-standing-fridge-freezer-with-freezer-at-top-172-x-70-cm-stainless-steel-look-total-no-frost",
@@ -129883,7 +129948,7 @@
     "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 104
+    "vodafone": 116
   },
   "health": {
     "signature": "",
