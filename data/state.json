@@ -49307,7 +49307,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T04:15:05+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49509,10 +49509,15 @@
           "at": "2026-12-06T04:15:05+00:00",
           "price": "999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T04:15:05+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49520,7 +49525,7 @@
         "variant": "Black / adapter only",
         "sku": "8806097039709",
         "price": "999.00",
-        "available": false,
+        "available": true,
         "currency": "EGP",
         "url": "https://www.rayashop.com/en/samsung-usb-c-wall-charger-45-watt-black-ep-t4511nbegue-2",
         "target_id": "samsung-t4511-black",
@@ -49707,7 +49712,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T04:15:05+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49891,7 +49896,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T04:15:05+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -50075,7 +50080,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T04:15:05+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -61076,17 +61081,22 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "7777.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "8499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:111113970:",
         "store": "vodafone",
         "name": "BOSCH Series 6, Bagless Vacuum Cleaner, 2000W,HEPA Hygienic Filter, BGS412000 - Blue",
         "variant": "BOSCH Series 6, Bagless Vacuum Cleaner, 2000W,HEPA Hygienic Filter, BGS412000 - Blue",
         "sku": "111113970",
-        "price": "7777.00",
+        "price": "8499.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-6-bagless-vacuum-cleaner-2000whepa-hygienic-filter-bgs412000-blue",
@@ -126344,17 +126354,22 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "49999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "57999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:KDN76XI3E9:",
         "store": "vodafone",
         "name": "Bosch Series 4, free-standing fridge-freezer with freezer at top, 186 x 75 cm, Brushed steel - 542 Liters",
         "variant": "Bosch Series 4, free-standing fridge-freezer with freezer at top, 186 x 75 cm, Brushed steel - 542 L",
         "sku": "KDN76XI3E9",
-        "price": "49999.00",
+        "price": "57999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-4-free-standing-fridge-freezer-with-freezer-at-top-186-x-75-cm-brushed-steel",
@@ -126383,17 +126398,22 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "28999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "29999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:HGA731BR0S:",
         "store": "vodafone",
         "name": "Bosch Series 4, Gas built-in oven, 60 x 60 cm, Stainless steel",
         "variant": "Bosch Series 4, Gas built-in oven, 60 x 60 cm, Stainless steel",
         "sku": "HGA731BR0S",
-        "price": "28999.00",
+        "price": "29999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-4-gas-built-in-oven-60-x-60-cm-stainless-steel",
@@ -126422,10 +126442,15 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "16999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "16999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:PGP6B5K60Q:",
         "store": "vodafone",
@@ -126461,10 +126486,15 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "15999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "15999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:DWK66PJ60T:",
         "store": "vodafone",
@@ -126500,10 +126530,15 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "23999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "23999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:DWK96PJ60T:",
         "store": "vodafone",
@@ -126539,10 +126574,15 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "69999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "69999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:KIN86AF3M8:",
         "store": "vodafone",
@@ -126578,10 +126618,15 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "34999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "34999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:HJG852YS0:",
         "store": "vodafone",
@@ -126617,17 +126662,22 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "41999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "50999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:SMP6EMC00V:",
         "store": "vodafone",
         "name": "Bosch Series 6, free-standing dishwasher, 60 cm, Brushed black steel anti-fingerprint - 14 Place Settings",
         "variant": "Bosch Series 6, free-standing dishwasher, 60 cm, Brushed black steel anti-fingerprint - 14 Place Set",
         "sku": "SMP6EMC00V",
-        "price": "41999.00",
+        "price": "50999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-6-free-standing-dishwasher-60-cm-brushed-black-steel-anti-fingerprint",
@@ -126656,10 +126706,15 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "47999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "47999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:SMS6EMI62V:",
         "store": "vodafone",
@@ -126695,10 +126750,15 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "62999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "62999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:KGN76CXEE8:",
         "store": "vodafone",
@@ -126734,10 +126794,15 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "60999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-06T13:38:09+00:00",
+          "price": "60999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-06T13:38:09+00:00",
       "item": {
         "key": "vodafone:KGN76CI3E8:",
         "store": "vodafone",
@@ -130053,7 +130118,7 @@
     "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 128
+    "vodafone": 140
   },
   "health": {
     "signature": "",
