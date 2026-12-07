@@ -49304,10 +49304,15 @@
           "at": "2026-12-06T04:15:05+00:00",
           "price": "900.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "900.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T21:31:09+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49514,10 +49519,15 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T21:31:09+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49709,10 +49719,15 @@
           "at": "2026-12-06T04:15:05+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T21:31:09+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49893,10 +49908,15 @@
           "at": "2026-12-06T04:15:05+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T21:31:09+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -50077,10 +50097,15 @@
           "at": "2026-12-06T04:15:05+00:00",
           "price": "922.00",
           "available": false
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "922.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T21:31:09+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -60783,10 +60808,15 @@
           "at": "2026-11-26T19:21:54+00:00",
           "price": "44999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "44999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:4444170443:",
         "store": "vodafone",
@@ -60847,10 +60877,15 @@
           "at": "2026-12-05T23:26:48+00:00",
           "price": "35999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "35999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T23:26:48+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:4444170444:",
         "store": "vodafone",
@@ -60901,18 +60936,23 @@
           "at": "2026-11-26T19:21:54+00:00",
           "price": "35999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "39399.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:4444170446:",
         "store": "vodafone",
         "name": "Bosch Coffee Machine Series 2 Fully automatic VeroCafe TIE20301 - Silk Silver",
         "variant": "Bosch Coffee Machine Series 2 Fully automatic VeroCafe TIE20301 - Silk Silver",
         "sku": "4444170446",
-        "price": "35999.00",
-        "available": true,
+        "price": "39399.00",
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-coffee-machine-series-2-fully-automatic-verocafe-tie20301-silk-silver",
         "source_path": "/en/prod/bosch-coffee-machine-series-2-fully-automatic-verocafe-tie20301-silk-silver",
@@ -60974,18 +61014,23 @@
           "at": "2026-11-26T18:07:13+00:00",
           "price": "1499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "1949.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:4444170439:",
         "store": "vodafone",
         "name": "Bosch Hand blender 450 W ErgoMixx MSM64110 - Red",
         "variant": "Bosch Hand blender 450 W ErgoMixx MSM64110 - Red",
         "sku": "4444170439",
-        "price": "1499.00",
-        "available": true,
+        "price": "1949.00",
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-hand-blender-450-w-ergomixx-msm64110-red",
         "source_path": "/en/prod/bosch-hand-blender-450-w-ergomixx-msm64110-red",
@@ -61028,10 +61073,15 @@
           "at": "2026-12-05T23:26:48+00:00",
           "price": "3499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "3499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T23:26:48+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:4444170432:",
         "store": "vodafone",
@@ -106852,10 +106902,15 @@
           "at": "2026-12-05T23:26:48+00:00",
           "price": "17445.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "17445.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T23:26:48+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:111113933:",
         "store": "vodafone",
@@ -106911,10 +106966,15 @@
           "at": "2026-12-05T23:26:48+00:00",
           "price": "7399.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "7399.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T23:26:48+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:111114105:",
         "store": "vodafone",
@@ -106970,10 +107030,15 @@
           "at": "2026-12-05T23:26:48+00:00",
           "price": "8245.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "8245.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T23:26:48+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:111113935:",
         "store": "vodafone",
@@ -107053,10 +107118,15 @@
           "at": "2026-11-26T19:21:54+00:00",
           "price": "5995.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "5995.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:111113939:",
         "store": "vodafone",
@@ -107064,7 +107134,7 @@
         "variant": "Black & Decker Stainless Steel Pyrex Blender 500W 1.5L Blender Jar - 5 Speeds SSBX525 - Grey/Black",
         "sku": "111113939",
         "price": "5995.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/black-decker-stainless-steel-pyrex-blender-500w-15l-blender-jar-5-speeds-ssbx525-grey-black",
         "source_path": "/en/prod/black-decker-stainless-steel-pyrex-blender-500w-15l-blender-jar-5-speeds-ssbx525-grey-black",
@@ -125659,17 +125729,22 @@
           "at": "2026-11-26T19:21:54+00:00",
           "price": "43999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "49999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T19:21:54+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:4444170445:",
         "store": "vodafone",
         "name": "Bosch Coffee Machine Full Digital automatic with milk container Vero Barista 600 TIS65621RW - Silver",
         "variant": "Bosch Coffee Machine Full Digital automatic with milk container Vero Barista 600 TIS65621RW - Silver",
         "sku": "4444170445",
-        "price": "43999.00",
+        "price": "49999.00",
         "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-coffee-machine-full-digital-automatic-with-milk-container-vero-barista-600-tis65621rw-silver",
@@ -125698,10 +125773,15 @@
           "at": "2026-12-05T23:26:48+00:00",
           "price": "32999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "32999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T23:26:48+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:GSN33ALEE8:",
         "store": "vodafone",
@@ -125737,10 +125817,15 @@
           "at": "2026-12-05T23:26:48+00:00",
           "price": "30999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-07T02:50:17+00:00",
+          "price": "30999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-05T23:26:48+00:00",
+      "last_seen": "2026-12-07T02:50:17+00:00",
       "item": {
         "key": "vodafone:KDN47NLEE8:",
         "store": "vodafone",
@@ -130188,7 +130273,7 @@
     "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 152
+    "vodafone": 164
   },
   "health": {
     "signature": "",
