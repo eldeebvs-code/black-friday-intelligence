@@ -49307,7 +49307,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T02:14:09+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49517,7 +49517,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T02:14:09+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49712,7 +49712,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T02:14:09+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49896,7 +49896,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T02:14:09+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -50080,7 +50080,7 @@
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T02:14:09+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -127044,15 +127044,20 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "60999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "60999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T13:38:09+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:KGN76CI3E8:",
         "store": "vodafone",
-        "name": "Bosch Series 6, free-standing fridge-freezer with freezer at bottom, 186 x 75 cm, Brushed steel - 526 Liters",
-        "variant": "Bosch Series 6, free-standing fridge-freezer with freezer at bottom, 186 x 75 cm, Brushed steel - 52",
+        "name": "Bosch Series 6 Free-Standing Bottom Freezer Refrigerator, 526 L, Brushed Steel - KGN76CI3E8",
+        "variant": "Bosch Series 6 Free-Standing Bottom Freezer Refrigerator, 526 L, Brushed Steel - KGN76CI3E8",
         "sku": "KGN76CI3E8",
         "price": "60999.00",
         "available": true,
@@ -127083,15 +127088,20 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "73999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "73999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:KGN86CI3E8:",
         "store": "vodafone",
-        "name": "Bosch Series 6, free-standing fridge-freezer with freezer at bottom, 186 x 86 cm, Brushed steel - 631 Liters",
-        "variant": "Bosch Series 6, free-standing fridge-freezer with freezer at bottom, 186 x 86 cm, Brushed steel - 63",
+        "name": "Bosch Series 6 Free-Standing Bottom Freezer Refrigerator, 631 L, Brushed Steel - KGN86CI3E8",
+        "variant": "Bosch Series 6 Free-Standing Bottom Freezer Refrigerator, 631 L, Brushed Steel - KGN86CI3E8",
         "sku": "KGN86CI3E8",
         "price": "73999.00",
         "available": true,
@@ -127117,17 +127127,22 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "57999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "58999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:KGN56LB3E9:",
         "store": "vodafone",
         "name": "Bosch Series 6 free-standing fridge-freezer with freezer at bottom, glass door 508L Black, Total No Frost",
         "variant": "Bosch Series 6 free-standing fridge-freezer with freezer at bottom, glass door 508L Black, Total No ",
         "sku": "KGN56LB3E9",
-        "price": "57999.00",
+        "price": "58999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-6-free-standing-fridge-freezer-with-freezer-at-bottom-glass-door-193-x-70-cm-black-total-no-frost",
@@ -127151,17 +127166,22 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "44999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "45999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:KGN49LB30U:",
         "store": "vodafone",
         "name": "Bosch Series 6 free-standing fridge-freezer with freezer at bottom, glass door 435L Black, Total No Frost",
         "variant": "Bosch Series 6 free-standing fridge-freezer with freezer at bottom, glass door 435L Black, Total No ",
         "sku": "KGN49LB30U",
-        "price": "44999.00",
+        "price": "45999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-6-free-standing-fridge-freezer-with-freezer-at-bottom-glass-door-203-x-70-cm-black-total-no-frost",
@@ -127185,15 +127205,20 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "69999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "69999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:KDN86AI3E9:",
         "store": "vodafone",
-        "name": "Bosch Series 6, free-standing fridge-freezer with freezer at top, 186 x 86 cm, Brushed steel - 641 Liters",
-        "variant": "Bosch Series 6, free-standing fridge-freezer with freezer at top, 186 x 86 cm, Brushed steel - 641 L",
+        "name": "Bosch Series 6 No Frost Top Freezer Refrigerator , 641 L , Stainless Steel - KDN86AI3E9",
+        "variant": "Bosch Series 6 No Frost Top Freezer Refrigerator , 641 L , Stainless Steel - KDN86AI3E9",
         "sku": "KDN86AI3E9",
         "price": "69999.00",
         "available": true,
@@ -127219,15 +127244,20 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "40999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "40999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:SMV4IMX62T:",
         "store": "vodafone",
-        "name": "Bosch Series 6, fully-integrated dishwasher, 60 cm - 14 Place Settings",
-        "variant": "Bosch Series 6, fully-integrated dishwasher, 60 cm - 14 Place Settings",
+        "name": "Bosch Series 6 Built-in Dishwasher, Full Integrated, 14 Place Settings, 60 cm - SMV4IMX62T",
+        "variant": "Bosch Series 6 Built-in Dishwasher, Full Integrated, 14 Place Settings, 60 cm - SMV4IMX62T",
         "sku": "SMV4IMX62T",
         "price": "40999.00",
         "available": true,
@@ -127253,15 +127283,20 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "33999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "33999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:HGG733EA0S:",
         "store": "vodafone",
-        "name": "Bosch Series 6, Gas built-in oven, 60 x 60 cm, Black",
-        "variant": "Bosch Series 6, Gas built-in oven, 60 x 60 cm, Black",
+        "name": "Bosch Series 6, Built-in Gas Oven, 60 x 60 cm, Black - HGG733EA0S",
+        "variant": "Bosch Series 6, Built-in Gas Oven, 60 x 60 cm, Black - HGG733EA0S",
         "sku": "HGG733EA0S",
         "price": "33999.00",
         "available": true,
@@ -127292,10 +127327,15 @@
           "at": "2026-11-26T22:14:15+00:00",
           "price": "19999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "19999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T22:14:15+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:PCP6A6I90:",
         "store": "vodafone",
@@ -127326,10 +127366,15 @@
           "at": "2026-11-23T21:26:33+00:00",
           "price": "19499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "19499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T21:26:33+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:PCP6A5I90M:",
         "store": "vodafone",
@@ -127360,10 +127405,15 @@
           "at": "2026-11-23T21:26:33+00:00",
           "price": "23499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "23499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T21:26:33+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:PCQ7A5I90:",
         "store": "vodafone",
@@ -127394,10 +127444,15 @@
           "at": "2026-11-23T21:26:33+00:00",
           "price": "25499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "25499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T21:26:33+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:PPQ7A6I45:",
         "store": "vodafone",
@@ -127428,10 +127483,15 @@
           "at": "2026-11-23T21:26:33+00:00",
           "price": "33999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T13:23:00+00:00",
+          "price": "33999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-23T21:26:33+00:00",
+      "last_seen": "2026-12-08T13:23:00+00:00",
       "item": {
         "key": "vodafone:PCR9A5I90:",
         "store": "vodafone",
@@ -130363,7 +130423,7 @@
     "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 188
+    "vodafone": 200
   },
   "health": {
     "signature": "",
