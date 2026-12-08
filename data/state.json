@@ -49156,11 +49156,6 @@
     "elghazawy:samsung-t4511-white:unspecified-seller": {
       "history": [
         {
-          "at": "2026-11-08T01:26:51+00:00",
-          "price": "900.00",
-          "available": true
-        },
-        {
           "at": "2026-11-09T01:29:50+00:00",
           "price": "900.00",
           "available": true
@@ -49304,10 +49299,15 @@
           "at": "2026-12-07T02:50:17+00:00",
           "price": "900.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "900.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-07T12:12:07+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49325,11 +49325,6 @@
     },
     "raya:samsung-t4511-black:unspecified-seller": {
       "history": [
-        {
-          "at": "2026-11-08T01:26:51+00:00",
-          "price": "999.00",
-          "available": false
-        },
         {
           "at": "2026-11-09T01:29:50+00:00",
           "price": "999.00",
@@ -49514,10 +49509,15 @@
           "at": "2026-12-07T02:50:17+00:00",
           "price": "999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-07T12:12:07+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49535,11 +49535,6 @@
     },
     "vodafone:111113989:Color=White": {
       "history": [
-        {
-          "at": "2026-11-08T01:26:51+00:00",
-          "price": "750.00",
-          "available": true
-        },
         {
           "at": "2026-11-09T01:29:50+00:00",
           "price": "750.00",
@@ -49709,10 +49704,15 @@
           "at": "2026-12-07T02:50:17+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-07T12:12:07+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49729,11 +49729,6 @@
     },
     "vodafone:111113991:Color=Black": {
       "history": [
-        {
-          "at": "2026-11-08T01:26:51+00:00",
-          "price": "750.00",
-          "available": true
-        },
         {
           "at": "2026-11-09T01:29:50+00:00",
           "price": "750.00",
@@ -49893,10 +49888,15 @@
           "at": "2026-12-07T02:50:17+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-07T12:12:07+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -49913,11 +49913,6 @@
     },
     "vodafone:111113585:": {
       "history": [
-        {
-          "at": "2026-11-08T01:26:51+00:00",
-          "price": "922.00",
-          "available": true
-        },
         {
           "at": "2026-11-09T01:29:50+00:00",
           "price": "922.00",
@@ -50077,10 +50072,15 @@
           "at": "2026-12-07T02:50:17+00:00",
           "price": "922.00",
           "available": false
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "922.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-07T12:12:07+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -61133,11 +61133,6 @@
     "vodafone:111113970:": {
       "history": [
         {
-          "at": "2026-11-07T15:21:23+00:00",
-          "price": "8499.00",
-          "available": true
-        },
-        {
           "at": "2026-11-12T21:21:59+00:00",
           "price": "8499.00",
           "available": true
@@ -61171,10 +61166,15 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "8499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "8499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T13:38:09+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:111113970:",
         "store": "vodafone",
@@ -126310,10 +126310,15 @@
           "at": "2026-11-26T20:21:24+00:00",
           "price": "30499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "30499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T20:21:24+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:HUA736ER0:",
         "store": "vodafone",
@@ -126349,17 +126354,22 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "29999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "33999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:SMS4IKC62T:",
         "store": "vodafone",
         "name": "Bosch Series 4, free-standing dishwasher, 60 cm, Brushed black steel anti-fingerprint - 13 Place Settings",
         "variant": "Bosch Series 4, free-standing dishwasher, 60 cm, Brushed black steel anti-fingerprint - 13 Place Set",
         "sku": "SMS4IKC62T",
-        "price": "29999.00",
+        "price": "33999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-4-free-standing-dishwasher-60-cm-brushed-black-steel-anti-fingerprint",
@@ -126388,10 +126398,15 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "40999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "40999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:SMS46NI01Q:",
         "store": "vodafone",
@@ -126427,10 +126442,15 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "41999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "41999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:SMS4EMI60V:",
         "store": "vodafone",
@@ -126466,17 +126486,22 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "53999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "54999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:KGN56CX30U:",
         "store": "vodafone",
         "name": "Bosch Series 4 free-standing fridge-freezer with freezer at bottom 505L Brushed black steel anti-fingerprint",
         "variant": "Bosch Series 4 free-standing fridge-freezer with freezer at bottom 505L Brushed black steel anti-fin",
         "sku": "KGN56CX30U",
-        "price": "53999.00",
+        "price": "54999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-4-free-standing-fridge-freezer-with-freezer-at-bottom-193-x-70-cm-brushed-black-steel-anti-fingerprint",
@@ -126505,17 +126530,22 @@
           "at": "2026-11-26T21:15:19+00:00",
           "price": "26999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "28999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-26T21:15:19+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:KDN43VL2E8:",
         "store": "vodafone",
         "name": "Bosch Series 4, free-standing fridge-freezer with freezer at top, 178 x 70 cm, Stainless steel look - 252 Liters",
         "variant": "Bosch Series 4, free-standing fridge-freezer with freezer at top, 178 x 70 cm, Stainless steel look ",
         "sku": "KDN43VL2E8",
-        "price": "26999.00",
+        "price": "28999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/bosch-series-4-free-standing-fridge-freezer-with-freezer-at-top-178-x-70-cm-stainless-steel-look",
@@ -126549,10 +126579,15 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "57999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "57999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T13:38:09+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:KDN76XI3E9:",
         "store": "vodafone",
@@ -126593,10 +126628,15 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "29999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "29999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T13:38:09+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:HGA731BR0S:",
         "store": "vodafone",
@@ -126637,10 +126677,15 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "16999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "16999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T13:38:09+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:PGP6B5K60Q:",
         "store": "vodafone",
@@ -126681,10 +126726,15 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "15999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "15999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T13:38:09+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:DWK66PJ60T:",
         "store": "vodafone",
@@ -126725,10 +126775,15 @@
           "at": "2026-12-06T13:38:09+00:00",
           "price": "23999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-08T02:14:09+00:00",
+          "price": "23999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-06T13:38:09+00:00",
+      "last_seen": "2026-12-08T02:14:09+00:00",
       "item": {
         "key": "vodafone:DWK96PJ60T:",
         "store": "vodafone",
@@ -130308,11 +130363,11 @@
     "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 176
+    "vodafone": 188
   },
   "health": {
     "signature": "",
-    "daily_at": "2026-12-06T21:31:09+00:00"
+    "daily_at": "2026-12-08T02:14:09+00:00"
   },
   "channel_welcome": "@NOV_OFFERS"
 }
