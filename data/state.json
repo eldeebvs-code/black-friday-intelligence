@@ -49156,11 +49156,6 @@
     "elghazawy:samsung-t4511-white:unspecified-seller": {
       "history": [
         {
-          "at": "2026-11-09T01:29:50+00:00",
-          "price": "900.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T01:23:33+00:00",
           "price": "900.00",
           "available": true
@@ -49304,10 +49299,15 @@
           "at": "2026-12-08T02:14:09+00:00",
           "price": "900.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "900.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T13:23:00+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "elghazawy:samsung-t4511-white:unspecified-seller",
         "store": "elghazawy",
@@ -49325,11 +49325,6 @@
     },
     "raya:samsung-t4511-black:unspecified-seller": {
       "history": [
-        {
-          "at": "2026-11-09T01:29:50+00:00",
-          "price": "999.00",
-          "available": false
-        },
         {
           "at": "2026-11-10T01:23:33+00:00",
           "price": "999.00",
@@ -49514,10 +49509,15 @@
           "at": "2026-12-08T02:14:09+00:00",
           "price": "999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T13:23:00+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "raya:samsung-t4511-black:unspecified-seller",
         "store": "raya",
@@ -49535,11 +49535,6 @@
     },
     "vodafone:111113989:Color=White": {
       "history": [
-        {
-          "at": "2026-11-09T01:29:50+00:00",
-          "price": "750.00",
-          "available": true
-        },
         {
           "at": "2026-11-10T01:23:33+00:00",
           "price": "750.00",
@@ -49709,10 +49704,15 @@
           "at": "2026-12-08T02:14:09+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T13:23:00+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:111113989:Color=White",
         "store": "vodafone",
@@ -49729,11 +49729,6 @@
     },
     "vodafone:111113991:Color=Black": {
       "history": [
-        {
-          "at": "2026-11-09T01:29:50+00:00",
-          "price": "750.00",
-          "available": true
-        },
         {
           "at": "2026-11-10T01:23:33+00:00",
           "price": "750.00",
@@ -49893,10 +49888,15 @@
           "at": "2026-12-08T02:14:09+00:00",
           "price": "750.00",
           "available": false
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "750.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T13:23:00+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:111113991:Color=Black",
         "store": "vodafone",
@@ -49913,11 +49913,6 @@
     },
     "vodafone:111113585:": {
       "history": [
-        {
-          "at": "2026-11-09T01:29:50+00:00",
-          "price": "922.00",
-          "available": true
-        },
         {
           "at": "2026-11-09T19:18:33+00:00",
           "price": "922.00",
@@ -50077,10 +50072,15 @@
           "at": "2026-12-08T02:14:09+00:00",
           "price": "922.00",
           "available": false
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "922.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-12-08T13:23:00+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:111113585:",
         "store": "vodafone",
@@ -64651,11 +64651,6 @@
     "vodafone:9559943890:": {
       "history": [
         {
-          "at": "2026-11-07T17:52:36+00:00",
-          "price": "2199.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T05:10:39+00:00",
           "price": "2199.00",
           "available": true
@@ -64689,10 +64684,15 @@
           "at": "2026-11-27T06:47:17+00:00",
           "price": "2199.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "2199.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T06:47:17+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:9559943890:",
         "store": "vodafone",
@@ -64710,11 +64710,6 @@
     "vodafone:9559943893:": {
       "history": [
         {
-          "at": "2026-11-07T17:52:36+00:00",
-          "price": "2699.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T05:10:39+00:00",
           "price": "2699.00",
           "available": true
@@ -64748,10 +64743,15 @@
           "at": "2026-11-27T06:47:17+00:00",
           "price": "2499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "2499.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T06:47:17+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:9559943893:",
         "store": "vodafone",
@@ -65204,11 +65204,6 @@
     "vodafone:122993172:": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "6000.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T06:09:10+00:00",
           "price": "6000.00",
           "available": true
@@ -65237,10 +65232,15 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "6000.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "6000.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:122993172:",
         "store": "vodafone",
@@ -65258,11 +65258,6 @@
     "vodafone:122993169:": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "2500.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T06:09:10+00:00",
           "price": "2500.00",
           "available": true
@@ -65291,10 +65286,15 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "2500.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "2500.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:122993169:",
         "store": "vodafone",
@@ -65444,11 +65444,6 @@
     "vodafone:1311209442:Color=Black&Storage=256": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "29499.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T06:09:10+00:00",
           "price": "29499.00",
           "available": true
@@ -65472,10 +65467,15 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "28899.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "28899.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:1311209442:Color=Black&Storage=256",
         "store": "vodafone",
@@ -65493,11 +65493,6 @@
     "vodafone:1311209444:Color=Orange&Storage=256": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "29499.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T06:09:10+00:00",
           "price": "29499.00",
           "available": true
@@ -65521,10 +65516,15 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "28899.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "28899.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:1311209444:Color=Orange&Storage=256",
         "store": "vodafone",
@@ -65532,7 +65532,7 @@
         "variant": "HONOR 600 5G Smart Phone (8/256) - Orange",
         "sku": "1311209444",
         "price": "28899.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/honor-600-5g-smart-phone-256gb?Color=Orange&Storage=256",
         "source_path": "/en/prod/honor-600-5g-smart-phone-256gb",
@@ -65542,11 +65542,6 @@
     "vodafone:1311209443:Color=Golden+White&Storage=256": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "29499.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T06:09:10+00:00",
           "price": "29499.00",
           "available": true
@@ -65570,10 +65565,15 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "28899.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "28899.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:1311209443:Color=Golden+White&Storage=256",
         "store": "vodafone",
@@ -65581,7 +65581,7 @@
         "variant": "HONOR 600 5G Smart Phone (8/256) - Golden White",
         "sku": "1311209443",
         "price": "28899.00",
-        "available": true,
+        "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/honor-600-5g-smart-phone-256gb?Color=Golden+White&Storage=256",
         "source_path": "/en/prod/honor-600-5g-smart-phone-256gb",
@@ -65591,11 +65591,6 @@
     "vodafone:1311209541:Color=Velvet+Black&Storage=128": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "18999.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T08:30:29+00:00",
           "price": "18999.00",
           "available": true
@@ -65629,18 +65624,23 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "18999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "19999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:1311209541:Color=Velvet+Black&Storage=128",
         "store": "vodafone",
         "name": "هاتف هونر 600 لايت 5G الذكي (8/256) - Velvet Black",
         "variant": "هاتف هونر 600 لايت 5G الذكي (8/256) - Velvet Black",
         "sku": "1311209541",
-        "price": "18999.00",
-        "available": false,
+        "price": "19999.00",
+        "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/honor-600-lite-5g-128gb?Color=Velvet+Black&Storage=128",
         "source_path": "/en/prod/honor-600-lite-5g-128gb",
@@ -65650,11 +65650,6 @@
     "vodafone:1311209543:Color=Desert+Gold&Storage=128": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "18999.00",
-          "available": true
-        },
-        {
           "at": "2026-11-10T08:30:29+00:00",
           "price": "18999.00",
           "available": true
@@ -65688,17 +65683,22 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "18999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "19999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:1311209543:Color=Desert+Gold&Storage=128",
         "store": "vodafone",
         "name": "HONOR 600 Lite 5G Smart Phone (8/128) - Desert Gold",
         "variant": "HONOR 600 Lite 5G Smart Phone (8/128) - Desert Gold",
         "sku": "1311209543",
-        "price": "18999.00",
+        "price": "19999.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/honor-600-lite-5g-128gb?Color=Desert+Gold&Storage=128",
@@ -65709,11 +65709,6 @@
     "vodafone:1311209540:Color=Sprout+Green&Storage=128": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "18999.00",
-          "available": false
-        },
-        {
           "at": "2026-11-10T08:30:29+00:00",
           "price": "18999.00",
           "available": false
@@ -65747,17 +65742,22 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "18999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "19999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:1311209540:Color=Sprout+Green&Storage=128",
         "store": "vodafone",
         "name": "هاتف هونر 600 لايت 5G الذكي (8/256) - Sprout Green",
         "variant": "هاتف هونر 600 لايت 5G الذكي (8/256) - Sprout Green",
         "sku": "1311209540",
-        "price": "18999.00",
+        "price": "19999.00",
         "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/honor-600-lite-5g-128gb?Color=Sprout+Green&Storage=128",
@@ -65768,11 +65768,6 @@
     "vodafone:1311209542:Color=Velvet+Grey&Storage=128": {
       "history": [
         {
-          "at": "2026-11-07T18:39:59+00:00",
-          "price": "18999.00",
-          "available": false
-        },
-        {
           "at": "2026-11-10T08:30:29+00:00",
           "price": "18999.00",
           "available": false
@@ -65806,17 +65801,22 @@
           "at": "2026-11-27T04:50:20+00:00",
           "price": "18999.00",
           "available": false
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "19999.00",
+          "available": false
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T04:50:20+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:1311209542:Color=Velvet+Grey&Storage=128",
         "store": "vodafone",
         "name": "HONOR 600 Lite 5G Smart Phone (8/128) - Velvet Grey",
         "variant": "HONOR 600 Lite 5G Smart Phone (8/128) - Velvet Grey",
         "sku": "1311209542",
-        "price": "18999.00",
+        "price": "19999.00",
         "available": false,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/honor-600-lite-5g-128gb?Color=Velvet+Grey&Storage=128",
@@ -108050,10 +108050,15 @@
           "at": "2026-11-27T06:47:17+00:00",
           "price": "52999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "52999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T06:47:17+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:4444170396:",
         "store": "vodafone",
@@ -108099,10 +108104,15 @@
           "at": "2026-11-27T06:47:17+00:00",
           "price": "53999.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "53999.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T06:47:17+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:4444170403:",
         "store": "vodafone",
@@ -108143,17 +108153,22 @@
           "at": "2026-11-21T14:25:34+00:00",
           "price": "485.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "969.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-21T14:25:34+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:122995061:",
         "store": "vodafone",
         "name": "Home DSL Huawei Super Wi-Fi",
         "variant": "Home DSL Huawei Super Wi-Fi",
         "sku": "122995061",
-        "price": "485.00",
+        "price": "969.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/home-dsl-huawei-super-wi-fi",
@@ -108187,17 +108202,22 @@
           "at": "2026-11-21T14:25:34+00:00",
           "price": "485.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "969.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-21T14:25:34+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:122993156:",
         "store": "vodafone",
         "name": "Home DSL ZTE Super Wi-Fi",
         "variant": "Home DSL ZTE Super Wi-Fi",
         "sku": "122993156",
-        "price": "485.00",
+        "price": "969.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/home-dsl-zte-super-wi-fi",
@@ -121632,17 +121652,22 @@
           "at": "2026-11-27T06:47:17+00:00",
           "price": "7499.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "7777.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-27T06:47:17+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:4444170559:",
         "store": "vodafone",
         "name": "Hisense Smart TV 32-inch A4 HD VIDAA - 32A4Q",
         "variant": "Hisense Smart TV 32-inch A4 HD VIDAA - 32A4Q",
         "sku": "4444170559",
-        "price": "7499.00",
+        "price": "7777.00",
         "available": true,
         "currency": "EGP",
         "url": "https://eshop.vodafone.com.eg/en/prod/hisense-smart-tv-32-inch-a4-hd-vidaa-32a4q",
@@ -127862,10 +127887,15 @@
           "at": "2026-11-24T04:48:57+00:00",
           "price": "2099.00",
           "available": true
+        },
+        {
+          "at": "2026-12-09T11:37:22+00:00",
+          "price": "2099.00",
+          "available": true
         }
       ],
       "pending": null,
-      "last_seen": "2026-11-24T05:43:49+00:00",
+      "last_seen": "2026-12-09T11:37:22+00:00",
       "item": {
         "key": "vodafone:9559943888:",
         "store": "vodafone",
@@ -130423,11 +130453,11 @@
     "cbfa07b5de9c57bc57fb8d2551147a3bdfb7e0f328661383c5540910d0b60cd3": "2026-12-05T08:31:48+00:00"
   },
   "cursors": {
-    "vodafone": 200
+    "vodafone": 212
   },
   "health": {
     "signature": "",
-    "daily_at": "2026-12-08T02:14:09+00:00"
+    "daily_at": "2026-12-09T11:37:22+00:00"
   },
   "channel_welcome": "@NOV_OFFERS"
 }
